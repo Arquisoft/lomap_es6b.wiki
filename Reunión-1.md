@@ -17,4 +17,5 @@ Se ha hablado sobre la necesidad de revisar información acerca de SOLID y de la
 * Decidir qué tecnología utilizar para el BackEnd
 * Decidir qué tecnología utilizar para el FrontEnd [#2](https://github.com/Arquisoft/lomap_es6b/issues/2)
 * Decidir qué tecnología utilizar para la persistencia
+* Decidir qué API utilizar para los mapas [#1](https://github.com/Arquisoft/lomap_es6b/issues/1)
 
