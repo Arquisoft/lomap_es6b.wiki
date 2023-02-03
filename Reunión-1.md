@@ -15,6 +15,6 @@ Se ha hablado sobre la necesidad de revisar información acerca de SOLID y de la
 * Estudio de las posibles APIS y tecnologías a utilizar.
 * Estudio del proyecto SOLID
 * Decidir qué tecnología utilizar para el BackEnd
-* Decidir qué tecnología utilizar para el FrontEnd #2
+* Decidir qué tecnología utilizar para el FrontEnd [#2](https://github.com/Arquisoft/lomap_es6b/issues/2)
 * Decidir qué tecnología utilizar para la persistencia
 
