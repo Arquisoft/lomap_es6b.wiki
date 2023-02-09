@@ -11,11 +11,11 @@ Participantes:
 
 Temas tratados:
 
-Política de ramificación
-Tecnología para la persistencia
-Tecnología para el backend
-Tecnología para el frontend 
-API para mapas
+Política de ramificación.
+Tecnología para la persistencia.
+Tecnología para el backend.
+Tecnología para el frontend.
+API para mapas.
 
 Tras un estudio previo a la reunión realizada sobre los temas arriba mencionados, pusimos en común nuestra opinión sobre los distintos temas, sin querer llegar a cerrar nada al 100%, con el objetivo de tener las cosas mas claras de cara a la siguiente clase de laboratorio.
 
