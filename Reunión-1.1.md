@@ -21,8 +21,8 @@ Tras un estudio previo a la reunión realizada sobre los temas arriba mencionado
 
 Algunos candidatos que se mencionaron durante la reunion para resolver dichos problemas problemas fueron:
  
-* Política de ramificación: Ramas master/dev + Ramas por persona
-* Tecnología para la persistencia: SQLLite,Oracle
-* Tecnología para el backend: Java,Node.js
+* Política de ramificación:  Ramas master/dev + Ramas por persona
+* Tecnología para la persistencia:  SQLLite,Oracle
+* Tecnología para el backend:  Java,Node.js
 * Tecnología para el frontend: React
-* API para mapas: Google Maps
+* API para mapas:  Google Maps
