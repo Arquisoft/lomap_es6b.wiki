@@ -13,7 +13,8 @@ Reparto de los primeros puntos de la documentación de cara a la próxima semana
 Inicio de la redacción de dichos puntos.
 
 **Tareas a realizar:**
-(Escribir aquí la issue de cada uno sobre la documentación)
+Manuel López -> Realizar apartado de "Requirements Overview" [#21](https://github.com/Arquisoft/lomap_es6b/issues/21).
+
 
 
 (Enlace de la docu)
