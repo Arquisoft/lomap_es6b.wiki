@@ -14,8 +14,8 @@ Inicio de la redacción de dichos puntos.
 
 **Tareas a realizar:**
 * Manuel López -> Realizar apartado de "Requirements Overview" [#21](https://github.com/Arquisoft/lomap_es6b/issues/21).
-
-
-
-(Enlace de la docu)
-https://unioviedo-my.sharepoint.com/:w:/g/personal/uo282249_uniovi_es/EbVnua07DxFIlz-ET3dKxkUBqtdLIBfEjmFA1S4zc8L32Q
+* Adriana Arias Coya -> 3.1 Business Context [#30](https://github.com/Arquisoft/lomap_es6b/issues/30)
+* Alberto Fernández Azcoaga -> 1.3. StakeHolders [#20](https://github.com/Arquisoft/lomap_es6b/issues/20)
+* Alicia Fernández Pushkina -> 2.0 Architecture Constraints [#24](https://github.com/Arquisoft/lomap_es6b/issues/24)
+* Daniel Uría Edroso -> 3.2 Technical Context [#28](https://github.com/Arquisoft/lomap_es6b/issues/28)
+* Jaime Sánchez Lorenzo -> 1.2 Quality Goals [#26](https://github.com/Arquisoft/lomap_es6b/issues/26)
