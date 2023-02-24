@@ -28,3 +28,5 @@
 * Realizar pruebas iniciales con PODs. [#63](https://github.com/Arquisoft/lomap_es6b/issues/63)
 * Realizar pruebas iniciales con Node.js. [#64](https://github.com/Arquisoft/lomap_es6b/issues/64)
 * Primer prototipo funcional. [#65](https://github.com/Arquisoft/lomap_es6b/issues/65)
+* Realizar pruebas iniciales con React. [#66](https://github.com/Arquisoft/lomap_es6b/issues/66)
+* Realizar pruebas iniciales con MongoDB. [#67](https://github.com/Arquisoft/lomap_es6b/issues/67)
