@@ -16,7 +16,7 @@
 	* Adriana -> [#55](https://github.com/Arquisoft/lomap_es6b/issues/55)
 	* Alicia -> [#53](https://github.com/Arquisoft/lomap_es6b/issues/53)
 	* Manuel -> [#56](https://github.com/Arquisoft/lomap_es6b/issues/56)
-	* Jaime -> (COMPLETAR)
+	* Jaime -> [#70](https://github.com/Arquisoft/lomap_es6b/issues/70)
 
 **Nuevos issues:**
 * Instalar todos las herramientas necesarias para el despliegue de la documentación. [#57](https://github.com/Arquisoft/lomap_es6b/issues/57)
