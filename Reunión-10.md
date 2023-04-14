@@ -8,7 +8,7 @@
 **Temas tratados:**
 * Feedback de la entrega.
 * Propuesta de solución para el problema del despliegue
-* 
+
 
 **Nuevos issues:**
 * Otorgar permisos a los amigos para compartir la información [#194](https://github.com/Arquisoft/lomap_es6b/issues/194)
