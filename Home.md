@@ -12,3 +12,5 @@
 * [Reunión 7.1 (18/03/2023)](https://github.com/Arquisoft/lomap_es6b/wiki/Reuni%C3%B3n-7.1)
 * [Reunión 8 (24/03/2023)](https://github.com/Arquisoft/lomap_es6b/wiki/Reuni%C3%B3n-8)
 * [Reunión 9 (31/03/2023)](https://github.com/Arquisoft/lomap_es6b/wiki/Reuni%C3%B3n-9)
+* [Reunión 10 (14/04/2023)](https://github.com/Arquisoft/lomap_es6b/wiki/Reuni%C3%B3n-10)
+
